@@ -11,3 +11,16 @@ wheels/
 
 # working datasets
 # papers-html/
+
+# Frontend artifacts
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+
+# Local caches and generated data
+data/chroma/*
+!data/chroma/.gitkeep
+data/text-cache/*
+!data/text-cache/.gitkeep
+.cache/
+!.cache/hf/.gitkeep
