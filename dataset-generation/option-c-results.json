@@ -1,0 +1,58 @@
+﻿[
+    {
+        "status":  "saved",
+        "url":  "https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems",
+        "message":  "ok",
+        "id":  "01",
+        "outfile":  "papers-html\\01-hidden-technical-debt-in-machine-learning-systems.html"
+    },
+    {
+        "status":  "error",
+        "url":  "https://pldi19.sigplan.org/details/mapl-2019/8/Triton-An-Intermediate-Language-and-Compiler-for-Tensors",
+        "message":  "The remote server returned an error: (404) Not Found.",
+        "id":  "06",
+        "outfile":  null
+    },
+    {
+        "status":  "saved",
+        "url":  "https://pytorch.org/wp-content/uploads/2025/09/pytorch_brand_guide_091925a.pdf",
+        "message":  "ok",
+        "id":  "07",
+        "outfile":  "papers-html\\07-pytorch-2-2.html"
+    },
+    {
+        "status":  "saved",
+        "url":  "https://www.usenix.org/conference/nsdi17/technical-sessions/presentation/crankshaw",
+        "message":  "ok",
+        "id":  "14",
+        "outfile":  "papers-html\\14-clipper-a-low-latency-online-prediction-serving-system-usenix.html"
+    },
+    {
+        "status":  "saved",
+        "url":  "https://www.usenix.org/conference/osdi18/presentation/xiao",
+        "message":  "ok",
+        "id":  "18",
+        "outfile":  "papers-html\\18-gandiva-introspective-cluster-scheduling-for-deep-learning-usenix.html"
+    },
+    {
+        "status":  "saved",
+        "url":  "https://www.usenix.org/conference/nsdi22/presentation/weng",
+        "message":  "ok",
+        "id":  "19",
+        "outfile":  "papers-html\\19-mlaas-in-the-wild-workload-analysis-and-scheduling-in-large-scale-heterogeneous-gpu.html"
+    },
+    {
+        "status":  "error",
+        "url":  "https://dl.acm.org/doi/abs/10.1145/2901318.2901355?preflayout=flat",
+        "message":  "The remote server returned an error: (403) Forbidden.",
+        "id":  "20",
+        "outfile":  null
+    },
+    {
+        "status":  "saved",
+        "url":  "https://www.usenix.org/conference/osdi20/presentation/narayanan-deepak",
+        "message":  "ok",
+        "id":  "21",
+        "outfile":  "papers-html\\21-heterogeneity-aware-cluster-scheduling-policies-for-deep-learning-workloads-usenix.html"
+    }
+]

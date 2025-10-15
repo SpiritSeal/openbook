@@ -1,0 +1,35 @@
+version: '3.9'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: openbook-api
+    environment:
+      - OPENBOOK_PAPERS_DIR=/app/papers-html
+      - OPENBOOK_DB=/app/data/chroma
+      - OPENBOOK_TEXT_CACHE=/app/data/text-cache
+      - OPENBOOK_COLLECTION=openbook-v1
+      - OPENBOOK_MODEL=all-MiniLM-L6-v2
+      - HF_HOME=/app/.cache/hf
+    ports:
+      - '8000:8000'
+    volumes:
+      - ./papers-html:/app/papers-html:ro
+      - ./data/chroma:/app/data/chroma
+      - ./data/text-cache:/app/data/text-cache
+      - ./.cache/hf:/app/.cache/hf
+
+  web:
+    build:
+      context: frontend
+    container_name: openbook-web
+    environment:
+      - PUBLIC_API_URL=http://api:8000
+      - HOST=0.0.0.0
+      - PORT=3000
+    ports:
+      - '3000:3000'
+    depends_on:
+      - api
